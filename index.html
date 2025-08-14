@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <style>
+        .container {
+            display: none;
+        }
+    </style>
+    <title>wordBeater</title>
+</head>
+<body class="bg-dark text-white">
+    <header class="bg-secondary text-center p-3 mb-5">
+        <h1>wordBeater</h1>
+    </header>
+
+    <div class="row mt-4">
+        <div class="col-md-6 mx-auto mb-5">
+            <div class="card card-body bg-secondary text-white" id="difficulty">
+                <h5 class="text-warning text-center mb-4">Select Difficulty</h5>
+                <div class="d-flex justify-content-center gap-3">
+                    <button type="button" class="btn btn-success" id="easy-btn">Easy (5s)</button>
+                    <button type="button" class="btn btn-warning" id="medium-btn">Medium (3s)</button>
+                    <button type="button" class="btn btn-danger" id="hard-btn">Hard (2s)</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container text-center">
+        <!-- WORD AND INPUT -->
+         <div class="row">
+            <div class="col-md-12 mx-auto">
+                <p class="lead">Type the given word within <span class="text-success" id="seconds"></span> seconds: </p>
+                <h2 class="display-2 mb-5" id="current-word"></h2>
+                <input type="text" class="form-control form-control-lg" id="word-input" placeholder="Start typing..." autofocus>
+                <h4 class="" id="message"></h4>
+
+                <!-- TIME AND SCORE -->
+                 <div class="row mt-5">
+                    <div class="col-md-6">
+                        <h3>Time left: <span id="time">0</span></h3>
+                    </div>
+                    <div class="col-md-6">
+                        <h3>Score: <span id="score">0</span></h3>
+                    </div>
+                 </div>
+
+                 <!-- INSTRUCTIONS -->
+                  <div class="row mt-5">
+                    <div class="col-md-12">
+                        <div class="card card-body bg-secondary text-white">
+                            <h5 class="text-warning">Instructions: </h5>
+                            <p>Type each word in the given time. <br> To play again, type the displayed word. <br> <span class="text-warning">Your score will reset.</span></p>
+                        </div>
+                    </div>
+                  </div>
+            </div>
+         </div>
+    </div>
+
+
+
+    <script src="js/main.js"></script>
+</body>
+</html>
